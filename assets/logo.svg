@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFB38A"/>
+      <stop offset="0.55" stop-color="#FF7A9C"/>
+      <stop offset="1" stop-color="#B57BFF"/>
+    </linearGradient>
+    <linearGradient id="photo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8FD3FF"/>
+      <stop offset="1" stop-color="#CDEBFF"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#5A1E5C" flood-opacity="0.28"/>
+    </filter>
+    <clipPath id="photoClip">
+      <rect x="322" y="300" width="380" height="270" rx="34"/>
+    </clipPath>
+    <clipPath id="tile"><rect x="64" y="64" width="896" height="896" rx="200"/></clipPath>
+  </defs>
+
+  <!-- background: rounded square, macOS icon style -->
+  <rect x="64" y="64" width="896" height="896" rx="200" fill="url(#bg)"/>
+  <g clip-path="url(#tile)"><circle cx="230" cy="220" r="120" fill="#FFFFFF" opacity="0.12"/>
+  <circle cx="840" cy="830" r="160" fill="#FFFFFF" opacity="0.10"/></g>
+
+  <!-- the PDF sheet -->
+  <g filter="url(#shadow)" transform="rotate(-4 512 540)">
+    <path d="M268 190 H650 L756 296 V840 a40 40 0 0 1 -40 40 H268 a40 40 0 0 1 -40 -40 V230 a40 40 0 0 1 40 -40 Z" fill="#FFFFFF"/>
+    <!-- folded corner -->
+    <path d="M650 190 V266 a30 30 0 0 0 30 30 H756 Z" fill="#FFD6E2"/>
+
+    <!-- the "photo" on the page: mountains + sun -->
+    <g clip-path="url(#photoClip)">
+      <rect x="322" y="300" width="380" height="270" fill="url(#photo)"/>
+      <circle cx="626" cy="368" r="34" fill="#FFE066"/>
+      <path d="M300 590 L430 430 L520 530 L580 470 L720 600 Z" fill="#6BCB77"/>
+      <path d="M430 430 L470 480 L445 470 L420 492 L400 466 Z" fill="#FFFFFF" opacity="0.9"/>
+    </g>
+
+    <!-- cute face -->
+    <ellipse cx="420" cy="672" rx="22" ry="28" fill="#3B2A4A"/>
+    <ellipse cx="604" cy="672" rx="22" ry="28" fill="#3B2A4A"/>
+    <circle cx="428" cy="662" r="8" fill="#FFFFFF"/>
+    <circle cx="612" cy="662" r="8" fill="#FFFFFF"/>
+    <ellipse cx="370" cy="728" rx="34" ry="20" fill="#FF8FAB" opacity="0.65"/>
+    <ellipse cx="654" cy="728" rx="34" ry="20" fill="#FF8FAB" opacity="0.65"/>
+    <path d="M478 722 Q512 760 546 722" fill="none" stroke="#3B2A4A" stroke-width="16" stroke-linecap="round"/>
+
+    <!-- PDF label -->
+    <rect x="404" y="790" width="216" height="64" rx="32" fill="#FF5C8A"/>
+    <text x="512" y="836" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-weight="800" font-size="44" fill="#FFFFFF" letter-spacing="4">PDF</text>
+  </g>
+
+  <!-- "screenshot" flash sparkles -->
+  <g transform="translate(790 230)">
+    <path d="M0 -92 C10 -22 22 -10 92 0 C22 10 10 22 0 92 C-10 22 -22 10 -92 0 C-22 -10 -10 -22 0 -92 Z" fill="#FFFFFF"/>
+  </g>
+  <g transform="translate(870 380) scale(0.42)">
+    <path d="M0 -92 C10 -22 22 -10 92 0 C22 10 10 22 0 92 C-10 22 -22 10 -92 0 C-22 -10 -10 -22 0 -92 Z" fill="#FFFFFF" opacity="0.9"/>
+  </g>
+</svg>
